@@ -1,0 +1,7 @@
+{
+  "name": "phone-auth-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
