@@ -29,3 +29,36 @@ yarn-error.log*
 
 # Optional eslint cache
 .eslintcache
+
+# Firebase config
+src/firebase/config.ts
+firebase-config.json
+google-services.json
+GoogleService-Info.plist
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Capacitor
+android/
+ios/
+node_modules/
+dist/
+www/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
