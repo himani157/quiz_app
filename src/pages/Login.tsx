@@ -244,7 +244,7 @@ const Login: React.FC = () => {
                     left: 0,
                     right: 0,
                     height: '40%',
-                    background: 'linear-gradient(135deg, #3880ff 0%, #5260ff 100%)',
+                    background: 'linear-gradient(135deg, #5a4df0ff 0%, #5260ff 100%)',
                     borderBottomLeftRadius: '20px',
                     borderBottomRightRadius: '20px'
                 }}></div>
@@ -273,7 +273,7 @@ const Login: React.FC = () => {
                                         />
                                         <IonText color="light">
                                             <h2 style={{ margin: '16px 0 8px 0', fontWeight: 'bold' }}>
-                                                Phone Verification
+                                                Welcome
                                             </h2>
                                         </IonText>
                                         <IonText color="light">

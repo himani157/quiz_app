@@ -1,0 +1,318 @@
+/* Home.css */
+.quiz-container {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Welcome Screen */
+.welcome-screen {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.quiz-header {
+    margin-bottom: 30px;
+}
+
+.header-icon {
+    font-size: 48px;
+    color: var(--ion-color-primary);
+    margin-bottom: 16px;
+}
+
+.quiz-header h2 {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+    color: var(--ion-color-dark);
+}
+
+.quiz-header p {
+    font-size: 1.1em;
+    color: var(--ion-color-medium);
+    margin: 0;
+}
+
+.welcome-card {
+    margin: 20px 0;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.feature-list {
+    margin-bottom: 24px;
+}
+
+.feature-list ion-item {
+    --padding-start: 0;
+    --inner-padding-end: 0;
+}
+
+.start-button {
+    --border-radius: 12px;
+    margin-top: 16px;
+    height: 50px;
+    font-weight: 600;
+}
+
+.user-info {
+    margin-top: 30px;
+}
+
+/* Category Screen */
+.category-screen {
+    padding: 10px 0;
+}
+
+.category-card {
+    text-align: center;
+    height: 120px;
+    margin: 8px;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.category-card:active {
+    transform: scale(0.95);
+}
+
+.category-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.category-name {
+    font-size: 0.8em;
+    font-weight: 500;
+    margin: 0;
+    color: var(--ion-color-dark);
+}
+
+/* Quiz Screen */
+.quiz-screen {
+    padding: 10px 0;
+}
+
+.quiz-progress {
+    margin-bottom: 20px;
+}
+
+.progress-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    font-size: 0.9em;
+    color: var(--ion-color-medium);
+}
+
+.question-card {
+    border-radius: 16px;
+    margin: 0;
+}
+
+.question-meta {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.question-text {
+    font-size: 1.2em;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0 0 20px 0;
+    color: var(--ion-color-dark);
+}
+
+.answers-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.answer-button {
+    --border-radius: 12px;
+    height: 50px;
+    font-size: 0.9em;
+    --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.answer-button:active {
+    transform: scale(0.98);
+}
+
+/* Results Screen */
+.results-screen {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.results-icon {
+    font-size: 64px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.results-card {
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.score-display {
+    padding: 20px 0;
+}
+
+.score-circle {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--ion-color-primary), var(--ion-color-secondary));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 8px 24px rgba(var(--ion-color-primary-rgb), 0.3);
+}
+
+.score-number {
+    font-size: 3em;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.score-total {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.score-percentage {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: var(--ion-color-primary);
+    margin: 0;
+}
+
+.action-button {
+    --border-radius: 12px;
+    height: 48px;
+    margin: 8px 0;
+}
+
+/* Loading Overlay */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.loading-spinner {
+    text-align: center;
+}
+
+.loading-spinner ion-icon {
+    font-size: 48px;
+    color: var(--ion-color-primary);
+}
+
+.spinning {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Color variants for categories */
+.category-icon.primary {
+    color: var(--ion-color-primary);
+}
+
+.category-icon.success {
+    color: var(--ion-color-success);
+}
+
+.category-icon.warning {
+    color: var(--ion-color-warning);
+}
+
+.category-icon.danger {
+    color: var(--ion-color-danger);
+}
+
+.category-icon.tertiary {
+    color: var(--ion-color-tertiary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 380px) {
+    .category-card {
+        height: 100px;
+    }
+
+    .category-icon {
+        font-size: 24px;
+    }
+
+    .question-text {
+        font-size: 1.1em;
+    }
+}
+
+/* Enhanced touch targets for mobile */
+ion-button {
+    --padding-top: 12px;
+    --padding-bottom: 12px;
+}
+
+/* Smooth transitions */
+ion-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+ion-card:active {
+    transform: translateY(2px);
+}
+
+/* Add background color to all screens */
+.quiz-container {
+    background: linear-gradient(135deg, #919eda 0%, #c89ef3 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Update the content area to have proper spacing */
+ion-content {
+    --background: transparent;
+}
+
+/* Make cards stand out with white background */
+ion-card {
+    --background: white;
+}
+
+/* Optional: Add some padding to the header */
+ion-toolbar {
+    --background: rgba(255, 255, 255, 0.95);
+    --border-width: 0;
+}
